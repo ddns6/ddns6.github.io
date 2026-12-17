@@ -268,7 +268,7 @@ label{flex-shrink:0;min-width:24px;font-weight:bold;white-space:nowrap;font-size
     <label>NAT</label>
     <span id="nat">检测中</span>
     <span class="sep">|</span>
-    <button id="btnIpr" class="jump-btn">ipa</button>
+    <button id="btnIpa" class="jump-btn">ipa</button>
     <span class="sep">|</span>
     <button id="btnIpr" class="jump-btn">ipr</button>
     <span class="sep">|</span>
@@ -555,6 +555,7 @@ label{flex-shrink:0;min-width:24px;font-weight:bold;white-space:nowrap;font-size
 })();
 
 // IP/NAT/二维码/条形码
+document.getElementById('btnIpa').onclick = ()=>location.href="ipa";
 document.getElementById('btnIpr').onclick = ()=>location.href="ipr";
 document.getElementById('btnIps').onclick = ()=>location.href="ips";
 document.getElementById('btnIpu').onclick = ()=>location.href="ipu";
